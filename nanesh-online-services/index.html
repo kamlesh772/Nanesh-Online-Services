@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Nanesh Online Services - Contact & Services" />
+  <title>Nanesh Online Services</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">Nanesh Online Services</h1>
+      <p class="tagline">yum likh dena</p>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <h2>Welcome</h2>
+      <p>Providing premium online solutions for your business and personal needs.</p>
+    </section>
+
+    <section id="about" class="container">
+      <h2>About Me</h2>
+      <p><strong>Kamlesh Kumae Pokharna</strong> — founder of Nanesh Online Services. Dedicated to delivering top-notch online solutions tailored to your needs.</p>
+    </section>
+
+    <section id="services" class="container">
+      <h2>Services</h2>
+      <ul class="services-list">
+        <li>Website Design & Development</li>
+        <li>Digital Marketing</li>
+        <li>SEO Optimization</li>
+        <li>Online Consultancy</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="container">
+      <h2>Projects</h2>
+      <p>Coming Soon - A showcase of our past work and successful projects.</p>
+    </section>
+
+    <section id="contact" class="container contact-section">
+      <h2>Contact</h2>
+      <p>Send a message — It will be saved to Google Sheet.</p>
+
+      <form id="contactForm" class="contact-form">
+        <label>
+          Name
+          <input type="text" name="name" id="name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" id="email" required />
+        </label>
+        <label>
+          Message
+          <textarea name="message" id="message" rows="5" required></textarea>
+        </label>
+        <button type="submit" id="submitBtn">Send Message</button>
+        <p id="formStatus" class="status"></p>
+      </form>
+
+      <p class="direct-email">Or email directly: <a href="mailto:aryanjain772@gmail.com">aryanjain772@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Nanesh Online Services — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Basic config: replace WEB_APP_URL with your deployed Apps Script web app URL
+    const CONFIG = {
+      WEB_APP_URL: "https://script.google.com/macros/s/AKfycbzOoqwcF_SKB2Y1SlZ_ve0BuYiprQ3nQVWnDFlz1nrfvTQTdLxxw6yN3y6rmzbUGQzt/exec"
+    };
+  </script>
+  <script src="js/script.js"></script>
+</body>
+</html>
